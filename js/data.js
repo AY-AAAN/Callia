@@ -37,6 +37,9 @@
       includes: ['Mythology', 'Philippine Constitution', 'World History'], sample: [], moods: ['wisdom'] }
   ];
 
+  /* The all-collections offer. regular = crossed-out price, price = what they pay. */
+  DC.BUNDLE = { tag: 'Grand opening offer', name: 'The Complete Dear Callia Library', regular: 499, price: 199 };
+
   DC.KEYWORDS = {
     'ambition-escape': 'ambition ambitious success goals career business growth motivation drive hustle',
     'faith-reflection': 'faith reflection christian prayer devotional spiritual inspiration hope god',
@@ -69,13 +72,13 @@
   DC.HOW_TO_ORDER = [
     { t: 'Choose a bundle', d: 'Browse the collections and pick the bundle you want.' },
     { t: 'Inform the page about your order', d: 'Message us on Messenger with the bundle you chose so we can expect your order.' },
-    { t: 'Fill in the Google Form', d: 'Enter your name, email and bundle, pay using the QR code in the form, then send us your payment screenshot on Messenger.' },
+    { t: 'Fill in the Google Form', d: 'Enter your name, email and bundle, pay using the QR code in the form, then upload your payment screenshot there.' },
     { t: 'Wait for your bundle in your email', d: 'Once we verify your payment, we send your Google Drive link to your email.' }
   ];
 
   /* FAQ and Terms wording – edit freely. */
   DC.FAQ = [
-    { q: 'How do I order?', a: 'Choose a bundle, message our page on Messenger to tell us your order, then fill in the Google Form and pay using the QR code inside it. Message us your payment screenshot to confirm.' },
+    { q: 'How do I order?', a: 'Choose a bundle, message our page on Messenger to tell us your order, then fill in the Google Form and pay using the QR code inside it. Upload your payment screenshot in the same form.' },
     { q: 'Which payment methods do you accept?', a: 'GCash and Land Bank. You will find the QR code inside the Google Form.' },
     { q: 'When do I get my files?', a: 'Once we have confirmed your payment, we send your Google Drive link to the email you gave in the Google Form.' },
     { q: 'Can I see the full list of titles first?', a: 'Yes. Message us and we will send you every title in the bundle before you order.' },
@@ -87,7 +90,7 @@
   DC.TERMS = [
     { id: 'orders', label: 'Orders & payment', items: [
       'An order is complete once you have messaged us your chosen bundle and filled in the Google Form.',
-      'Pay by GCash or Land Bank using the QR code in the Google Form. Please pay the exact total for your order, then message us your screenshot.',
+      'Pay by GCash or Land Bank using the QR code in the Google Form. Please pay the exact total for your order, then upload your payment screenshot in the form.',
       'We confirm your payment before sending any files.'] },
     { id: 'delivery', label: 'Delivery', items: [
       'Files are delivered as a Google Drive link sent to the email you gave in the Google Form.',
