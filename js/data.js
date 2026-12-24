@@ -40,7 +40,7 @@
   DC.KEYWORDS = {
     'ambition-escape': 'ambition ambitious success goals career business growth motivation drive hustle',
     'faith-reflection': 'faith reflection christian prayer devotional spiritual inspiration hope god',
-    'fictional-escape': 'fiction fictional escape novel story stories fantasy romance mystery',
+    'fictional-escape': 'love fiction fictional escape novel story stories fantasy romance mystery',
     'little-wonders': 'little wonders kids children young readers picture bedtime library',
     'mindful-chapters': 'mindful mindfulness calm wellness self help habits peace healing',
     'readers-wishlist': 'wishlist popular favorites requests bestsellers trending',
@@ -69,15 +69,14 @@
   DC.HOW_TO_ORDER = [
     { t: 'Choose a bundle', d: 'Browse the collections and pick the bundle you want.' },
     { t: 'Inform the page about your order', d: 'Message us on Messenger with the bundle you chose so we can expect your order.' },
-    { t: 'Fill in the Google Form', d: 'Give your name, email and chosen bundle so we know where to send your files.' },
-    { t: 'Confirm your payment', d: 'We send you the GCash or Land Bank details on Messenger. After paying, message us and send your screenshot.' },
+    { t: 'Fill in the Google Form', d: 'Enter your name, email and bundle, pay using the QR code in the form, then send us your payment screenshot on Messenger.' },
     { t: 'Wait for your bundle in your email', d: 'Once we verify your payment, we send your Google Drive link to your email.' }
   ];
 
   /* FAQ and Terms wording – edit freely. */
   DC.FAQ = [
-    { q: 'How do I order?', a: 'Choose a bundle, message our page on Messenger to tell us your order, then fill in the Google Form. After you pay, message us again to confirm your payment.' },
-    { q: 'Which payment methods do you accept?', a: 'GCash and Land Bank. Message us on Messenger and we will send you the payment details.' },
+    { q: 'How do I order?', a: 'Choose a bundle, message our page on Messenger to tell us your order, then fill in the Google Form and pay using the QR code inside it. Message us your payment screenshot to confirm.' },
+    { q: 'Which payment methods do you accept?', a: 'GCash and Land Bank. You will find the QR code inside the Google Form.' },
     { q: 'When do I get my files?', a: 'Once we have confirmed your payment, we send your Google Drive link to the email you gave in the Google Form.' },
     { q: 'Can I see the full list of titles first?', a: 'Yes. Message us and we will send you every title in the bundle before you order.' },
     { q: 'Can I order more than one bundle?', a: 'Of course. Tell us every bundle you want when you message us and in the Google Form.' },
@@ -88,7 +87,7 @@
   DC.TERMS = [
     { id: 'orders', label: 'Orders & payment', items: [
       'An order is complete once you have messaged us your chosen bundle and filled in the Google Form.',
-      'Pay by GCash or Land Bank using the payment details we send you on Messenger. Please pay the exact total for your order, then message us that you have paid.',
+      'Pay by GCash or Land Bank using the QR code in the Google Form. Please pay the exact total for your order, then message us your screenshot.',
       'We confirm your payment before sending any files.'] },
     { id: 'delivery', label: 'Delivery', items: [
       'Files are delivered as a Google Drive link sent to the email you gave in the Google Form.',
