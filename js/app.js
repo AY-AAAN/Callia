@@ -41,6 +41,9 @@
     $('#collGrid').innerHTML = CS.list().map(collCard).join('') +
       '<div class="callout reveal"><h3>found something you love?</h3><p>Send us your order and complete your payment. We personally deliver your collection.</p><a href="#order">order now ↗</a></div>';
 
+    const b = DC.BUNDLE;
+    $('#bundle').innerHTML = '<p class="bundle-tag">' + esc(b.tag) + '</p><h3>' + esc(b.name) + '</h3><p class="bundle-price">' + priceTag(b.regular, b.price) + '</p><p>Save ' + money(b.regular - b.price) + ' and get all seven collections.</p><a class="btn btn-gold" href="#order">order the complete library ↗</a>';
+
     /* mood helper */
     $('#moodChips').innerHTML = DC.MOODS.map(m => '<button type="button" class="chip" data-mood="' + m.id + '" aria-pressed="false">' + esc(m.label) + '</button>').join('');
     $('#moodChips').addEventListener('click', function (e) {
