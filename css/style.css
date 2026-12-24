@@ -168,7 +168,7 @@ p { margin: 0 0 1em; }
 .face.front em { font-style: normal; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; margin-top: 12px; text-decoration: underline; text-underline-offset: 4px; display: block; }
 
 /* steps */
-.steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; counter-reset: s; }
+.steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; counter-reset: s; }
 .steps li { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: 24px; counter-increment: s; }
 .steps li h3 { display: flex; align-items: center; gap: 14px; font-size: 1.3rem; margin-bottom: .5em; }
 .steps li h3::before { content: counter(s); flex: 0 0 40px; height: 40px; border-radius: 50%; background: var(--wine); color: var(--white); display: grid; place-items: center; font-family: var(--sans); font-size: 1rem; font-weight: 700; }
