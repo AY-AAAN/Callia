@@ -38,7 +38,7 @@
   ];
 
   /* The all-collections offer. regular = crossed-out price, price = what they pay. */
-  DC.BUNDLE = { tag: 'Grand opening offer', name: 'The Complete Dear Callia Library', regular: 499, price: 199 };
+  DC.BUNDLE = { tag: 'Grand opening offer', name: 'The Complete Dear Callia Library', regular: 499, price: 159 };
 
   DC.KEYWORDS = {
     'ambition-escape': 'ambition ambitious success goals career business growth motivation drive hustle',
