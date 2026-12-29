@@ -14,7 +14,7 @@
   /* titles: set a number once you know how many books a collection holds and it shows on the card.
      includes / sample: optional lists on the collection page. Leave [] to show "Want the full title list?" */
   DC.COLLECTIONS = [
-    { id: 'ambition-escape', no: '01', name: 'The Ambition Escape', tone: 'gold', titles: null, regular: 149, price: 109,
+    { id: 'ambition-escape', no: '01', name: 'The Ambition Archive', tone: 'gold', titles: null, regular: 149, price: 109,
       summary: 'Books for the driven, the dreamers and the ones building something.',
       includes: ['Business Books', 'Careers & Professionalism', 'Entrepreneurship, Marketing & Sales', 'Financial & Motivational Books', 'Freelance Ebooks', 'Start-Up Business Guides', 'Stocks, Trading & Investment'], sample: [], moods: ['drive'] },
     { id: 'faith-reflection', no: '02', name: 'The Faith & Reflection Collection', tone: 'rose', titles: null, regular: 129, price: 89,
@@ -32,13 +32,13 @@
     { id: 'readers-wishlist', no: '06', name: "The Reader's Wishlist", tone: 'clay', titles: null, regular: 179, price: 129,
       summary: 'The books everyone keeps asking for, gathered in one place.',
       includes: ['2024 Requested Ebooks', '2025 Requested Ebooks', '2026 Requested Ebooks'], sample: [], moods: ['wish'] },
-    { id: 'wonder-wisdom', no: '07', name: 'The Wonder & Wisdom Collection', tone: 'goldsoft', titles: null, regular: 179, price: 129,
+    { id: 'wonder-wisdom', no: '07', name: 'The Wonder & Wisdom Collection', tone: 'goldsoft', titles: null, regular: 179, price: 99,
       summary: 'Curious minds and big ideas, with lessons worth keeping.',
       includes: ['Mythology', 'Philippine Constitution', 'World History'], sample: [], moods: ['wisdom'] }
   ];
 
   /* The all-collections offer. regular = crossed-out price, price = what they pay. */
-  DC.BUNDLE = { tag: 'Grand opening offer', name: 'The Complete Dear Callia Library', regular: 499, price: 159 };
+  DC.BUNDLE = { tag: 'Grand opening offer', name: 'The Complete Dear Callia Library', regular: 499, price: 199 };
 
   DC.KEYWORDS = {
     'ambition-escape': 'ambition ambitious success goals career business growth motivation drive hustle',
